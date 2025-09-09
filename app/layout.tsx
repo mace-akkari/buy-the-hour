@@ -1,5 +1,6 @@
 import type { Metadata } from "next";
 import "./globals.css";
+import { AppToaster } from "@/components/ui/Toaster";
 
 export const metadata: Metadata = {
   title: "Buy the hour",
@@ -13,7 +14,10 @@ export default function RootLayout({
 }>) {
   return (
     <html lang="en">
-      <body className="dark">{children}</body>
+      <body className="dark">
+        {children}
+        <AppToaster />
+      </body>
     </html>
   );
 }

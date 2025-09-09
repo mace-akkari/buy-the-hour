@@ -13,6 +13,7 @@ import { Label } from "@/components/ui/label";
 import { Calendar, PoundSterling, Tag } from "lucide-react";
 import { addDoc, collection } from "firebase/firestore";
 import { db } from "@/lib/firebase";
+import { toast } from "@/components/ui/Toaster";
 
 export function AddPurchaseForm() {
   const [highlight, setHighlight] = useState(false);
@@ -21,12 +22,20 @@ export function AddPurchaseForm() {
   // add items to db
   const addPurchase = async () => {
     if (newItem.name && newItem.cost && newItem.date) {
-      await addDoc(collection(db, "userPurchaseHistory"), {
-        name: newItem.name.trim(),
-        cost: newItem.cost,
-        date: newItem.date,
-      });
-      setNewItem({ name: "", cost: "", date: "" });
+      try {
+        await addDoc(collection(db, "userPurchaseHistory"), {
+          name: newItem.name.trim(),
+          cost: newItem.cost,
+          date: newItem.date,
+        });
+        setNewItem({ name: "", cost: "", date: "" });
+        toast.success("Purchase added to inventory");
+      } catch (err) {
+        console.error("Failed to add purchase", err);
+        toast.error("Failed to add purchase");
+      }
+    } else {
+      toast.error("Please fill in all fields");
     }
   };
 

@@ -12,6 +12,7 @@ import {
 import { db } from "@/lib/firebase";
 import { Card, CardContent, CardHeader, CardTitle } from "@/components/ui/card";
 import { Trash2 } from "lucide-react";
+import { toast } from "@/components/ui/Toaster";
 
 type Purchase = { id: string; name: string; cost: number; date: string };
 
@@ -45,14 +46,12 @@ export function PurchaseHistory() {
   const deletePurchase = async (purchase: Purchase) => {
     try {
       await deleteDoc(doc(db, "userPurchaseHistory", purchase.id));
+      toast.success(`Deleted "${purchase.name}"`);
     } catch (err) {
       console.error("Failed to delete purchase", err);
+      toast.error("Failed to delete purchase");
     }
   };
-
-  // const deletePurchase = (purchase: Purchase): Promise<void> => {
-  //   return deleteDoc(doc(db, "userPurchaseHistory", purchase.id));
-  // };
 
   return (
     <Card className="bg-white/5 border-white/10">
