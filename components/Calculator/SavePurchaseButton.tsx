@@ -20,7 +20,7 @@ function SavePurchaseButton() {
   return (
     <button
       type="button"
-      className="rounded-md bg-primary px-4 py-2 font-semibold  text-white hover:opacity-90"
+      className="rounded-md bg-primary px-4 py-2 font-semibold cursor-pointer text-white hover:opacity-90"
       onClick={handleClick}
     >
       Save purchase amount

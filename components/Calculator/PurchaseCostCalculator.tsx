@@ -87,7 +87,7 @@ export function PurchaseCostCalculator({
         <div className="mt-4 grid grid-cols-1 sm:grid-cols-2 gap-3">
           <button
             onClick={() => setTabValue("calculator")}
-            className="w-full bg-muted text-foreground font-semibold py-2 rounded-md hover:bg-muted/80 transition"
+            className="w-full bg-muted text-foreground font-semibold py-2 rounded-md hover:bg-muted/80 transition cursor-pointer"
           >
             ← Back to Salary Calculator
           </button>

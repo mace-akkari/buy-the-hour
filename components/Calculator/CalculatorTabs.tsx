@@ -21,8 +21,12 @@ export function CalculatorTabs() {
   return (
     <Tabs value={tabValue} onValueChange={setTabValue} className="w-full">
       <TabsList className="grid w-full grid-cols-2">
-        <TabsTrigger value="calculator">Salary Calculator</TabsTrigger>
-        <TabsTrigger value="purchase">Purchase Cost</TabsTrigger>
+        <TabsTrigger value="calculator" className="cursor-pointer">
+          Salary Calculator
+        </TabsTrigger>
+        <TabsTrigger value="purchase" className="cursor-pointer">
+          Purchase Cost
+        </TabsTrigger>
       </TabsList>
 
       <TabsContent value="calculator">

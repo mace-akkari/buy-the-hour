@@ -15,7 +15,7 @@ export function LogoutButton() {
   return (
     <button
       onClick={handleLogout}
-      className="text-lg text-muted-foreground hover:text-accent transition"
+      className="text-lg text-muted-foreground hover:text-accent transition cursor-pointer"
     >
       Log out
     </button>

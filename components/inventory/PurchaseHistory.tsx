@@ -96,7 +96,7 @@ export function PurchaseHistory() {
                         onClick={() => deletePurchase(purchase)}
                         aria-label={`Delete ${purchase.name}`}
                         title="Delete"
-                        className="inline-flex h-6 w-6 items-center justify-center rounded hover:bg-white/10 focus:outline-none focus:ring-2 focus:ring-white/20"
+                        className="inline-flex h-6 w-6 items-center justify-center rounded hover:bg-white/10 focus:outline-none focus:ring-2 focus:ring-white/20 cursor-pointer"
                       >
                         <Trash2 className="h-4 w-4" />
                         <span className="sr-only">Delete</span>
