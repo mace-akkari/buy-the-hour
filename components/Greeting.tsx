@@ -22,11 +22,13 @@ export function Greeting() {
   if (!user) return null;
 
   return (
-    <p className="text-lg font-medium text-accent">
-      {getGreeting()},{" "}
-      <span className="capitalize">
-        {user.displayName?.split(" ")[0] || "Hi there"}.
-      </span>
+    <p className="text-lg sm:text-xl font-semibold text-accent truncate max-w-[50vw] sm:max-w-none">
+      {getGreeting()}
+      {user.displayName && (
+        <>
+          , <span className="capitalize">{user.displayName.split(" ")[0]}</span>
+        </>
+      )}
     </p>
   );
 }
