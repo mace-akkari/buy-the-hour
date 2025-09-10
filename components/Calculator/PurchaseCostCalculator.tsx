@@ -34,7 +34,7 @@ export function PurchaseCostCalculator({
   const hoursNeeded = purchaseAmount / hourlyRate;
 
   return (
-    <Card>
+    <Card className="bg-white/5 border-white/10">
       <CardHeader>
         <CardTitle>Calculate Purchase Time Cost</CardTitle>
         <CardDescription>

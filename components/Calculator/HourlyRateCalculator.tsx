@@ -27,7 +27,7 @@ export function HourlyRateCalculator({
   setTabValue: (value: string) => void;
 }) {
   return (
-    <Card>
+    <Card className="bg-white/5 border-white/10">
       <CardHeader>
         <CardTitle>Calculate Your Hourly Rate</CardTitle>
         <CardDescription>
