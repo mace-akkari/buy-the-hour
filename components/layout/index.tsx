@@ -9,7 +9,7 @@ import { Menu } from "lucide-react";
 import { useNavbarLogic } from "./navbarLogic";
 
 export function Navbar() {
-  const { user, toggle, menuOpen, setMenuOpen, isLoggedIn, isLoggedOut } =
+  const { toggle, menuOpen, setMenuOpen, isLoggedIn, isLoggedOut } =
     useNavbarLogic();
 
   return (

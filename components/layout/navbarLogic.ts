@@ -30,9 +30,6 @@ export function useNavbarLogic() {
   const isLoggedIn = !!user;
   const isLoggedOut = !user;
 
-  const showBurger = isLoggedIn;
-  const showMobileSignIn = isLoggedOut;
-
   return {
     user,
     toggle,
